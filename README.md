@@ -2,7 +2,7 @@
 
 智能客服实战项目包含 98 个主线学习日和 4 个基础强化学习日。每天约一小时，从一笔模拟订单出发，逐步学习 Python、模型调用、会话记忆和售后知识检索。每一步先预测程序行为，再动手实现，用实际输入和输出验收。
 
-[学习计划](AI应用开发学习计划.md) · [验收进度](progress.md) · [每日笔记](notes/) · [手工用例](tests/day01.md)
+[学习计划](AI应用开发学习计划.md) · [验收进度](progress.md) · [Python 知识掌握清单](docs/python-skills.md) · [教学与七日复盘](docs/superpowers/plans/2026-12-28-learning-review.md) · [每日笔记](notes/) · [手工用例](tests/day01.md)
 
 ## 运行订单查询
 
